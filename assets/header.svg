@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 380" width="1200" height="380" role="img" aria-label="Peeyush Gupta. Building logistics technology at Weeple.">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#050a3a"/>
+      <stop offset="0.55" stop-color="#0a14a8"/>
+      <stop offset="1" stop-color="#0011ff"/>
+    </linearGradient>
+    <linearGradient id="route" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ff9933"/>
+      <stop offset="0.5" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#3ddc84"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="card"><rect width="1200" height="380" rx="22"/></clipPath>
+    <path id="lane" d="M70 300 C 220 300, 250 215, 400 215 S 600 300, 760 285 S 960 175, 1130 205"/>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace; }
+      .dash { stroke-dasharray: 10 12; animation: move 1.6s linear infinite; }
+      @keyframes move { to { stroke-dashoffset: -44; } }
+      .pulse { animation: pulse 2.4s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+      @keyframes pulse { 0%, 100% { transform: scale(1); opacity: .9; } 50% { transform: scale(1.9); opacity: .15; } }
+      .fade { animation: in .9s ease-out backwards; }
+      .d1 { animation-delay: .15s; } .d2 { animation-delay: .5s; } .d3 { animation-delay: .85s; } .d4 { animation-delay: 1.2s; }
+      @keyframes in { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+      .star { animation: tw 3s ease-in-out infinite; }
+      @keyframes tw { 0%, 100% { opacity: .15; } 50% { opacity: .7; } }
+      .cursor { animation: blink 1s steps(1) infinite; }
+      @keyframes blink { 50% { opacity: 0; } }
+    </style>
+  </defs>
+
+  <g clip-path="url(#card)">
+    <rect width="1200" height="380" fill="url(#bg)"/>
+    <!-- tricolour edge -->
+    <rect width="400" height="6" fill="#ff9933"/><rect x="400" width="400" height="6" fill="#ffffff"/><rect x="800" width="400" height="6" fill="#138808"/>
+
+    <!-- grid -->
+    <g stroke="#ffffff" stroke-opacity="0.06">
+      <path d="M0 95H1200M0 190H1200M0 285H1200M150 0V380M300 0V380M450 0V380M600 0V380M750 0V380M900 0V380M1050 0V380"/>
+    </g>
+    <g fill="#ffffff">
+      <circle class="star" cx="930" cy="60" r="2"/><circle class="star" cx="1010" cy="120" r="1.6" style="animation-delay:.8s"/>
+      <circle class="star" cx="1120" cy="70" r="2.2" style="animation-delay:1.5s"/><circle class="star" cx="860" cy="130" r="1.4" style="animation-delay:2.1s"/>
+      <circle class="star" cx="1070" cy="40" r="1.4" style="animation-delay:.4s"/>
+    </g>
+
+    <!-- route -->
+    <use href="#lane" fill="none" stroke="#ffffff" stroke-opacity="0.14" stroke-width="12" stroke-linecap="round"/>
+    <use href="#lane" class="dash" fill="none" stroke="url(#route)" stroke-width="3.5" stroke-linecap="round"/>
+
+    <!-- stops -->
+    <g>
+      <circle class="pulse" cx="70" cy="300" r="9" fill="#ff9933"/><circle cx="70" cy="300" r="6" fill="#ff9933" stroke="#fff" stroke-width="2"/>
+      <circle class="pulse" cx="400" cy="215" r="8" fill="#ffffff" style="animation-delay:.6s"/><circle cx="400" cy="215" r="5" fill="#fff"/>
+      <circle class="pulse" cx="760" cy="285" r="8" fill="#ffffff" style="animation-delay:1.2s"/><circle cx="760" cy="285" r="5" fill="#fff"/>
+      <circle class="pulse" cx="1130" cy="205" r="9" fill="#3ddc84" style="animation-delay:1.8s"/><circle cx="1130" cy="205" r="6" fill="#3ddc84" stroke="#fff" stroke-width="2"/>
+    </g>
+    <g class="mono" font-size="12" fill="#c9cfff">
+      <text x="56" y="330">IDEA</text><text x="378" y="246">BUILD</text><text x="742" y="316">SHIP</text><text x="1084" y="236">DELIVER</text>
+    </g>
+
+    <!-- truck travelling the route -->
+    <g>
+      <circle r="20" fill="url(#glow)" opacity="0.55"/>
+      <g transform="translate(-19,-17)">
+        <rect x="0" y="3" width="23" height="15" rx="2.5" fill="#ffffff"/>
+        <path d="M23 8h8.5l5.5 6v4H23z" fill="#ff9933"/>
+        <rect x="26" y="10" width="5" height="4" rx="1" fill="#0a14a8"/>
+        <circle cx="8" cy="20" r="3.6" fill="#050a3a" stroke="#fff" stroke-width="1.6"/>
+        <circle cx="29" cy="20" r="3.6" fill="#050a3a" stroke="#fff" stroke-width="1.6"/>
+      </g>
+      <animateMotion dur="9s" repeatCount="indefinite" rotate="auto" keyPoints="0;1" keyTimes="0;1" calcMode="linear"><mpath href="#lane"/></animateMotion>
+    </g>
+
+    <!-- text -->
+    <text class="mono fade d1" x="70" y="78" font-size="16" fill="#9fb0ff" letter-spacing="3">HELLO, I'M</text>
+    <text class="sans fade d2" x="68" y="140" font-size="62" font-weight="800" fill="#ffffff" letter-spacing="-1">Peeyush Gupta</text>
+    <text class="sans fade d3" x="70" y="178" font-size="23" font-weight="500" fill="#dfe4ff">Building logistics technology at Weeple</text>
+    <g class="fade d4">
+      <text class="mono" x="820" y="330" font-size="14" fill="#c9cfff">$ move --goods --anywhere-in-india<tspan class="cursor" fill="#ff9933"> ▍</tspan></text>
+    </g>
+  </g>
+</svg>
