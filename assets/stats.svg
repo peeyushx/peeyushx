@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 170" width="1200" height="170" role="img" aria-label="217 free logistics calculators, 19,683 India pincode pages, 219 MCP tools for AI assistants, 3000+ cities served by Weeple">
+  <defs>
+    <linearGradient id="c" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1157"/><stop offset="1" stop-color="#0a14a8"/></linearGradient>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace; }
+      .n { font-size: 46px; font-weight: 800; fill: #ffffff; }
+      .l { font-size: 15px; fill: #c9cfff; }
+      .bar { animation: grow 1.4s ease-out backwards; transform-box: fill-box; transform-origin: left; }
+      @keyframes grow { from { transform: scaleX(0); } }
+    </style>
+  </defs>
+  <g>
+    <rect x="0" y="0" width="285" height="170" rx="18" fill="url(#c)"/>
+    <rect class="bar" x="24" y="24" width="56" height="5" rx="2.5" fill="#ff9933"/>
+    <text class="sans n" x="24" y="92">217</text>
+    <text class="sans l" x="24" y="122">free logistics calculators</text>
+    <text class="mono" x="24" y="146" font-size="12" fill="#8f9bff">CFT · CBM · freight · customs</text>
+  </g>
+  <g transform="translate(305,0)">
+    <rect width="285" height="170" rx="18" fill="url(#c)"/>
+    <rect class="bar" x="24" y="24" width="56" height="5" rx="2.5" fill="#ffffff" style="animation-delay:.2s"/>
+    <text class="sans n" x="24" y="92">19,683</text>
+    <text class="sans l" x="24" y="122">India pincode pages</text>
+    <text class="mono" x="24" y="146" font-size="12" fill="#8f9bff">post offices · districts · nearby</text>
+  </g>
+  <g transform="translate(610,0)">
+    <rect width="285" height="170" rx="18" fill="url(#c)"/>
+    <rect class="bar" x="24" y="24" width="56" height="5" rx="2.5" fill="#3ddc84" style="animation-delay:.4s"/>
+    <text class="sans n" x="24" y="92">219</text>
+    <text class="sans l" x="24" y="122">MCP tools for AI assistants</text>
+    <text class="mono" x="24" y="146" font-size="12" fill="#8f9bff">Claude · ChatGPT · Cursor</text>
+  </g>
+  <g transform="translate(915,0)">
+    <rect width="285" height="170" rx="18" fill="url(#c)"/>
+    <rect class="bar" x="24" y="24" width="56" height="5" rx="2.5" fill="#ff9933" style="animation-delay:.6s"/>
+    <text class="sans n" x="24" y="92">3000+</text>
+    <text class="sans l" x="24" y="122">cities served by Weeple</text>
+    <text class="mono" x="24" y="146" font-size="12" fill="#8f9bff">door to door across India</text>
+  </g>
+</svg>
